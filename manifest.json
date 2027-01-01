@@ -1,51 +1,52 @@
 {
-  "version": "0.3.0",
-  "notes": "Gom nhóm theo đối tượng, tự đồng bộ giờ các máy, cập nhật OTA. Cần onnxruntime.dll cạnh exe.",
+  "version": "0.3.1",
+  "notes": "Chọn ảnh mốc từng máy ngay bước 1, đồng bộ giờ trước khi quét để lưới đúng thứ tự. Cần onnxruntime.dll cạnh exe.",
   "assets": {
     "photo-select.exe": {
-      "url": "https://raw.githubusercontent.com/tientaisv/Toolimageselect/main/releases/v0.3.0/photo-select.exe.b64.001",
-      "sha256": "8920e83de7c3fddfd8f500ab72d9ab548825d8a0204dcf8e880a987192eb73a7",
-      "size": 19196928,
+      "url": "https://raw.githubusercontent.com/tientaisv/Toolimageselect/main/releases/v0.3.1/photo-select.exe.b64.001",
+      "sha256": "c562551fb608fc6231754adcc5ca90e27b517f9be75031ebd895aa85eb24ec30",
+      "size": 19298816,
       "encoding": "base64",
       "parts": [
-        "https://raw.githubusercontent.com/tientaisv/Toolimageselect/main/releases/v0.3.0/photo-select.exe.b64.001",
-        "https://raw.githubusercontent.com/tientaisv/Toolimageselect/main/releases/v0.3.0/photo-select.exe.b64.002",
-        "https://raw.githubusercontent.com/tientaisv/Toolimageselect/main/releases/v0.3.0/photo-select.exe.b64.003",
-        "https://raw.githubusercontent.com/tientaisv/Toolimageselect/main/releases/v0.3.0/photo-select.exe.b64.004",
-        "https://raw.githubusercontent.com/tientaisv/Toolimageselect/main/releases/v0.3.0/photo-select.exe.b64.005",
-        "https://raw.githubusercontent.com/tientaisv/Toolimageselect/main/releases/v0.3.0/photo-select.exe.b64.006",
-        "https://raw.githubusercontent.com/tientaisv/Toolimageselect/main/releases/v0.3.0/photo-select.exe.b64.007",
-        "https://raw.githubusercontent.com/tientaisv/Toolimageselect/main/releases/v0.3.0/photo-select.exe.b64.008",
-        "https://raw.githubusercontent.com/tientaisv/Toolimageselect/main/releases/v0.3.0/photo-select.exe.b64.009"
+        "https://raw.githubusercontent.com/tientaisv/Toolimageselect/main/releases/v0.3.1/photo-select.exe.b64.001",
+        "https://raw.githubusercontent.com/tientaisv/Toolimageselect/main/releases/v0.3.1/photo-select.exe.b64.002",
+        "https://raw.githubusercontent.com/tientaisv/Toolimageselect/main/releases/v0.3.1/photo-select.exe.b64.003",
+        "https://raw.githubusercontent.com/tientaisv/Toolimageselect/main/releases/v0.3.1/photo-select.exe.b64.004",
+        "https://raw.githubusercontent.com/tientaisv/Toolimageselect/main/releases/v0.3.1/photo-select.exe.b64.005",
+        "https://raw.githubusercontent.com/tientaisv/Toolimageselect/main/releases/v0.3.1/photo-select.exe.b64.006",
+        "https://raw.githubusercontent.com/tientaisv/Toolimageselect/main/releases/v0.3.1/photo-select.exe.b64.007",
+        "https://raw.githubusercontent.com/tientaisv/Toolimageselect/main/releases/v0.3.1/photo-select.exe.b64.008",
+        "https://raw.githubusercontent.com/tientaisv/Toolimageselect/main/releases/v0.3.1/photo-select.exe.b64.009"
       ]
     },
     "photo-select-cli.exe": {
-      "url": "https://raw.githubusercontent.com/tientaisv/Toolimageselect/main/releases/v0.3.0/photo-select-cli.exe.b64.001",
-      "sha256": "2222b7992da4d441d069e8adcc51b275e70ec85694841711d4692dd62cefab90",
-      "size": 14142976,
+      "url": "https://raw.githubusercontent.com/tientaisv/Toolimageselect/main/releases/v0.3.1/photo-select-cli.exe.b64.001",
+      "sha256": "34d3b98ba70e968b7db79b37eba1ea4ab50830c45f0758b2180ddd4ea7de164d",
+      "size": 14232576,
       "encoding": "base64",
       "parts": [
-        "https://raw.githubusercontent.com/tientaisv/Toolimageselect/main/releases/v0.3.0/photo-select-cli.exe.b64.001",
-        "https://raw.githubusercontent.com/tientaisv/Toolimageselect/main/releases/v0.3.0/photo-select-cli.exe.b64.002",
-        "https://raw.githubusercontent.com/tientaisv/Toolimageselect/main/releases/v0.3.0/photo-select-cli.exe.b64.003",
-        "https://raw.githubusercontent.com/tientaisv/Toolimageselect/main/releases/v0.3.0/photo-select-cli.exe.b64.004",
-        "https://raw.githubusercontent.com/tientaisv/Toolimageselect/main/releases/v0.3.0/photo-select-cli.exe.b64.005",
-        "https://raw.githubusercontent.com/tientaisv/Toolimageselect/main/releases/v0.3.0/photo-select-cli.exe.b64.006"
+        "https://raw.githubusercontent.com/tientaisv/Toolimageselect/main/releases/v0.3.1/photo-select-cli.exe.b64.001",
+        "https://raw.githubusercontent.com/tientaisv/Toolimageselect/main/releases/v0.3.1/photo-select-cli.exe.b64.002",
+        "https://raw.githubusercontent.com/tientaisv/Toolimageselect/main/releases/v0.3.1/photo-select-cli.exe.b64.003",
+        "https://raw.githubusercontent.com/tientaisv/Toolimageselect/main/releases/v0.3.1/photo-select-cli.exe.b64.004",
+        "https://raw.githubusercontent.com/tientaisv/Toolimageselect/main/releases/v0.3.1/photo-select-cli.exe.b64.005",
+        "https://raw.githubusercontent.com/tientaisv/Toolimageselect/main/releases/v0.3.1/photo-select-cli.exe.b64.006",
+        "https://raw.githubusercontent.com/tientaisv/Toolimageselect/main/releases/v0.3.1/photo-select-cli.exe.b64.007"
       ]
     },
     "onnxruntime.dll": {
-      "url": "https://raw.githubusercontent.com/tientaisv/Toolimageselect/main/releases/v0.3.0/onnxruntime.dll.b64.001",
+      "url": "https://raw.githubusercontent.com/tientaisv/Toolimageselect/main/releases/v0.3.1/onnxruntime.dll.b64.001",
       "sha256": "dec964ab1ee36cc9b0ae247d13b376627992fc57dec0454354017ab8fd84f1ea",
       "size": 14186016,
       "encoding": "base64",
       "parts": [
-        "https://raw.githubusercontent.com/tientaisv/Toolimageselect/main/releases/v0.3.0/onnxruntime.dll.b64.001",
-        "https://raw.githubusercontent.com/tientaisv/Toolimageselect/main/releases/v0.3.0/onnxruntime.dll.b64.002",
-        "https://raw.githubusercontent.com/tientaisv/Toolimageselect/main/releases/v0.3.0/onnxruntime.dll.b64.003",
-        "https://raw.githubusercontent.com/tientaisv/Toolimageselect/main/releases/v0.3.0/onnxruntime.dll.b64.004",
-        "https://raw.githubusercontent.com/tientaisv/Toolimageselect/main/releases/v0.3.0/onnxruntime.dll.b64.005",
-        "https://raw.githubusercontent.com/tientaisv/Toolimageselect/main/releases/v0.3.0/onnxruntime.dll.b64.006",
-        "https://raw.githubusercontent.com/tientaisv/Toolimageselect/main/releases/v0.3.0/onnxruntime.dll.b64.007"
+        "https://raw.githubusercontent.com/tientaisv/Toolimageselect/main/releases/v0.3.1/onnxruntime.dll.b64.001",
+        "https://raw.githubusercontent.com/tientaisv/Toolimageselect/main/releases/v0.3.1/onnxruntime.dll.b64.002",
+        "https://raw.githubusercontent.com/tientaisv/Toolimageselect/main/releases/v0.3.1/onnxruntime.dll.b64.003",
+        "https://raw.githubusercontent.com/tientaisv/Toolimageselect/main/releases/v0.3.1/onnxruntime.dll.b64.004",
+        "https://raw.githubusercontent.com/tientaisv/Toolimageselect/main/releases/v0.3.1/onnxruntime.dll.b64.005",
+        "https://raw.githubusercontent.com/tientaisv/Toolimageselect/main/releases/v0.3.1/onnxruntime.dll.b64.006",
+        "https://raw.githubusercontent.com/tientaisv/Toolimageselect/main/releases/v0.3.1/onnxruntime.dll.b64.007"
       ]
     }
   }
