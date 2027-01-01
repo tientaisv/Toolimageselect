@@ -4,8 +4,8 @@
   "assets": {
     "photo-select.exe": {
       "url": "https://raw.githubusercontent.com/tientaisv/Toolimageselect/main/releases/v0.3.1/photo-select.exe.b64.001",
-      "sha256": "c562551fb608fc6231754adcc5ca90e27b517f9be75031ebd895aa85eb24ec30",
-      "size": 19298816,
+      "sha256": "1ba31836a83fc3f67588e4ba7182bc9a19ed532bbaf14484c582962c198d010d",
+      "size": 19300352,
       "encoding": "base64",
       "parts": [
         "https://raw.githubusercontent.com/tientaisv/Toolimageselect/main/releases/v0.3.1/photo-select.exe.b64.001",
@@ -21,7 +21,7 @@
     },
     "photo-select-cli.exe": {
       "url": "https://raw.githubusercontent.com/tientaisv/Toolimageselect/main/releases/v0.3.1/photo-select-cli.exe.b64.001",
-      "sha256": "34d3b98ba70e968b7db79b37eba1ea4ab50830c45f0758b2180ddd4ea7de164d",
+      "sha256": "754e5e132f3a38f29d86db1eb240240903e442a9edf7a8a485568bb70c60d7d9",
       "size": 14232576,
       "encoding": "base64",
       "parts": [
